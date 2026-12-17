@@ -1,6 +1,6 @@
 import os
 
-LINE = "I die at midnight because that is when your streaming, backups and updates all ambush me at once."
+LINE = "I drop at 11pm because that is when your neighbour's router and I fight over the one channel neither of us will give up."
 
 
 def main():
